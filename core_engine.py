@@ -1,5 +1,3 @@
-"""Decide the best programming language and file extension yourself based on the task.
-Return ONLY a single valid JSON object with keys:
   "language": string (e.g. "HTML/CSS/JS", "C#", "C++", "Python", "PHP", etc.),
   "filename": string (appro"""
 
