@@ -1,6 +1,3 @@
-  "language": string (e.g. "HTML/CSS/JS", "C#", "C++", "Python", "PHP", etc.),
-  "filename": string (appro"""
-
 SOFT_TEMP_LIMIT_C = 60.0
 HARD_TEMP_LIMIT_C = 66.0
 
